@@ -1,0 +1,64 @@
+/* CSS Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo */
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 2;
+    color: black;
+    background-color:rgb(228, 228, 225);
+    /* Centralizar texto */
+    height: 100vh;
+    display: flex;
+    justify-content: center; /* centraliza horizontal */
+    align-items: center;     /* centraliza vertical */
+    flex-direction: column;  /* organiza em coluna */
+    text-align: center;      /* centraliza o texto */
+}
+
+header {
+    padding: 20px;
+    box-shadow: 0 2px 10px rgba(42, 40, 64,0.8);
+    border-radius: 10px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 70px;
+    font-size: 300%;
+}
+
+section {
+    margin-bottom: 100px;
+    font-size: 110%;
+}
+
+#inicial {
+    font-size: 130%;
+    width: 460px;
+    margin-bottom: 30px;
+    margin: 0 auto;
+}
+
+input {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    width: 70%;       /* Ocupa a largura total do container */
+    padding: 12px;     /* Aumenta o tamanho interno (altura) */
+    font-size: 16px;   /* Aumenta o tamanho da fonte */
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+}
+
+button {
+    width: 25%;       /* Ocupa a largura total do container */
+    padding: 6px;     /* Aumenta o tamanho interno (altura) */
+    font-size: 18px;   /* Aumenta o tamanho da fonte */
+    box-sizing: border-box; /* Garante que o padding não aumente a largura total */
+}
